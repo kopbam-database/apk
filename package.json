@@ -1,0 +1,13 @@
+{
+  "name": "kopbam-digital",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0",
+    "html2canvas": "^1.4.1",
+    "@google/genai": "^0.21.0"
+  }
+}
